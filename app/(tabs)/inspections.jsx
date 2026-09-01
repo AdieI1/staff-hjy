@@ -7,8 +7,8 @@ import {
   Text,
   View,
 } from "react-native";
-import InspectionCard from "../components/InspectionCard";
-import InspectionHeader from "../components/InspectionHeader";
+import InspectionCard from "@/components/InspectionCard";
+import InspectionHeader from "@/components/InspectionHeader";
 export default function Inspections() {
   const router = useRouter();
   const [activeTab, setActiveTab] = useState("All Records");
@@ -220,19 +220,17 @@ const styles = StyleSheet.create({
 
   panel: {
     flex: 1,
-
-    marginTop: -22,
-
+    marginTop: -82,
     marginHorizontal: 10,
-
     backgroundColor: "#F5F7FF",
-
     borderTopLeftRadius: 10,
     borderTopRightRadius: 10,
-
     elevation: 8,
-
-    zIndex: 10,
+    shadowColor: "#000000",
+    shadowOpacity: 0.15,
+    shadowOffset: { width: 0, height: 3 },
+    shadowRadius: 6,
+    zIndex: 20,
   },
 
 

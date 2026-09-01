@@ -13,7 +13,7 @@ export default function Header({
 
         {/* Staff Profile Picture */}
         <Image
-          source={require("../../assets/images/staffpic.jpg")}
+          source={require("../assets/images/staffpic.jpg")}
           style={styles.avatar}
           resizeMode="cover"
         />

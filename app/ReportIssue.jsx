@@ -16,9 +16,9 @@ import {
     View,
 } from "react-native";
 
-import ReportVehicleCard from "./components/ReportIssue/ReportVehicleCard";
+import ReportVehicleCard from "@/components/ReportIssue/ReportVehicleCard";
 
-import ReportIssueForm from "./components/ReportIssue/ReportIssueForm";
+import ReportIssueForm from "@/components/ReportIssue/ReportIssueForm";
 
 export default function ReportIssue() {
 
@@ -34,7 +34,7 @@ export default function ReportIssue() {
 
       <LinearGradient
 
-        colors={["#7A151A", "#B5282B"]}
+        colors={["#4F0A11", "#9E1E21"]}
 
         start={{ x: 0, y: 0 }}
 

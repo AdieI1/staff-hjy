@@ -46,7 +46,7 @@ export default function OverviewCard({
 }) {
   return (
     <View style={styles.card}>
-      <Text style={styles.heading}>Today's Overview</Text>
+      <Text style={styles.heading}>{"Today's Overview"}</Text>
 
       <View style={styles.statsContainer}>
         <OverviewItem

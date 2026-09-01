@@ -1,8 +1,8 @@
 import { LinearGradient } from "expo-linear-gradient";
 import {
-    StyleSheet,
-    Text,
-    View,
+  StyleSheet,
+  Text,
+  View,
 } from "react-native";
 
 export default function InspectionHeader() {
@@ -14,7 +14,6 @@ export default function InspectionHeader() {
       style={styles.header}
     >
       <View style={styles.content}>
-
         <Text style={styles.title}>
           Vehicle Inspection
         </Text>
@@ -22,22 +21,18 @@ export default function InspectionHeader() {
         <Text style={styles.subtitle}>
           Inspection Assignments.
         </Text>
-
       </View>
     </LinearGradient>
   );
 }
 
 const styles = StyleSheet.create({
-
   header: {
-    height: 145,
-
+    height: 210,
     width: "100%",
-
-    paddingTop: 50,
-
-    paddingHorizontal: 24,
+    paddingTop: 45,
+    paddingHorizontal: 16,
+    zIndex: 10,
   },
 
   content: {
@@ -46,20 +41,14 @@ const styles = StyleSheet.create({
 
   title: {
     color: "#FFFFFF",
-
-    fontSize: 23,
-
+    fontSize: 22,
     fontWeight: "700",
-
-    marginBottom: 2,
+    marginBottom: 4,
   },
 
   subtitle: {
-    color: "#D9BFC1",
-
-    fontSize: 15,
-
+    color: "#F0D8D9",
+    fontSize: 13,
     fontWeight: "400",
   },
-
 });

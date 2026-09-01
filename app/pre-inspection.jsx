@@ -10,8 +10,8 @@ import {
     View,
 } from "react-native";
 
-import InspectionChecklistCard from "./components/preInspection/InspectionChecklistCard";
-import VehicleInspectionCard from "./components/preInspection/VehicleInspectionCard";
+import InspectionChecklistCard from "@/components/preInspection/InspectionChecklistCard";
+import VehicleInspectionCard from "@/components/preInspection/VehicleInspectionCard";
 
 export default function PreInspection() {
   const router = useRouter();

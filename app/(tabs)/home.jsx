@@ -8,11 +8,11 @@ import {
   View,
 } from "react-native";
 
-import Header from "../components/Header";
-import OverviewCard from "../components/OverviewCard";
-import ReportMessage from "../components/ReportMessage";
-import SuccessCard from "../components/SuccessCard";
-import TaskCard from "../components/TaskCard";
+import Header from "@/components/Header";
+import OverviewCard from "@/components/OverviewCard";
+import ReportMessage from "@/components/ReportMessage";
+import SuccessCard from "@/components/SuccessCard";
+import TaskCard from "@/components/TaskCard";
 
 export default function Home() {
   const router = useRouter();
@@ -175,7 +175,7 @@ export default function Home() {
 
           <View style={styles.tasksHeader}>
             <Text style={styles.tasksTitle}>
-              Today's Tasks
+              {"Today's Tasks"}
             </Text>
 
             <Text
